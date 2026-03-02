@@ -9,8 +9,6 @@ Projeto de uma Landing Page para uma clínica médica, desenvolvido para pratica
 * **Google Fonts:** Utilização da fonte *DM Sans*.
 
 ## 📸 Demonstração
-
-*(Dica: Você pode tirar um print da sua tela e colocar o arquivo na pasta do projeto para exibir aqui)*
 ![Preview do Projeto](./images/page.png)
 
 ## 🛠️ Como executar o projeto
