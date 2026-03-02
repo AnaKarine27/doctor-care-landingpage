@@ -1,17 +1,17 @@
-# 🏥 DoctorCare - Landing Page
+# DoctorCare - Landing Page
 
 Projeto de uma Landing Page para uma clínica médica, desenvolvido para praticar estruturas semânticas de HTML5 e estilização com CSS3.
 
-## 🚀 Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 * **HTML5:** Estruturação semântica do conteúdo.
 * **CSS3:** Estilização e layouts com Flexbox/Grid.
 * **Google Fonts:** Utilização da fonte *DM Sans*.
 
-## 📸 Demonstração
+## Demonstração
 ![Preview do Projeto](./images/page.png)
 
-## 🛠️ Como executar o projeto
+## Como executar o projeto
 
 1. Clone este repositório:
    ```bash
